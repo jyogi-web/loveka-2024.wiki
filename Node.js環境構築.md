@@ -44,3 +44,13 @@ npm app.js
 ```bash
 npm start
 ```
+
+ネットワークに関するアクセス許可について出てくると思うので**許可**を押す
+
+動作確認
+
+> http://localhost:3000
+
+結果
+
+> Hello World!
