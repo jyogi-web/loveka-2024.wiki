@@ -38,7 +38,7 @@ npmについてはググってください
 
 サーバーの実行
 ```bash
-npm app.js
+npm app.mjs
 ```
 もしくは
 ```bash
