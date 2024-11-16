@@ -8,7 +8,9 @@ nvm(node version manager)を用いた環境構築を推奨
 
 基本的には[以下の記事](https://zenn.dev/y_2_k/articles/e419bcf729e82d)を参照
 
-Node.jsのバージョンは **v23.2.0**
+Node.jsのバージョンは ~~**v23.2.0**~~
+
+v18.13.0にしました（デプロイの関係上）
 
 ### 参考記事
 https://zenn.dev/y_2_k/articles/e419bcf729e82d
